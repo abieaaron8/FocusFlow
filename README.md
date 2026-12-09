@@ -1,213 +1,288 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=SF+Pro+Display&weight=600&size=34&duration=3000&pause=1000&color=6B8F71&center=true&vCenter=true&width=900&lines=Hi+%F0%9F%91%8B+I'm+Abie+Aaron;AI+%26+ML+Engineer;Full+Stack+Developer;Building+beautiful+software+with+purpose." />
+# 🍃 FocusFlow
 
-<br><br>
+### Modern Student Management System built with React + Vite
 
-<img src="https://img.shields.io/badge/FocusFlow-6B8F71?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react"/>
-<img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite"/>
-<img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi"/>
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
+*A beautifully crafted academic management platform inspired by enterprise university ERP systems, featuring Apple-inspired design principles and Japanese minimalism.*
+
+<br>
+
+![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react)
+![Vite](https://img.shields.io/badge/Vite-8-646CFF?style=for-the-badge&logo=vite)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-5-7952B3?style=for-the-badge&logo=bootstrap)
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-Animation-0055FF?style=for-the-badge)
+![Responsive](https://img.shields.io/badge/Responsive-✔-6B8F71?style=for-the-badge)
+![License](https://img.shields.io/badge/License-MIT-success?style=for-the-badge)
 
 </div>
 
 ---
 
-# About Me
+## 📸 Preview
 
-```txt
-Name        : Abie Aaron
-Role        : AI & ML Engineering Student
-University  : Karunya Institute of Technology and Sciences
-Passion     : Building elegant software products
-Current     : Full Stack Development • AI • Embedded Systems
+<p align="center">
+
+<img src="./assets/banner.png" width="100%" alt="FocusFlow Banner"/>
+
+</p>
+
+---
+
+# ✨ Overview
+
+FocusFlow is a **modern Student Management System** designed to simplify academic administration through a clean, elegant and responsive interface.
+
+Inspired by premium software products such as **Apple**, **Linear**, **Vercel**, and university ERP platforms like **EduServe**, FocusFlow combines usability, performance, and minimalist design into one cohesive experience.
+
+---
+
+# 🚀 Features
+
+| Feature | Description |
+|----------|-------------|
+| 👨‍🎓 Student Records | Manage student profiles and academic information |
+| 📅 Attendance | Track attendance efficiently |
+| 📝 Examination | Manage examinations and results |
+| 📊 Dashboard | Modern analytics dashboard |
+| 📱 Responsive | Optimized for desktop, tablet and mobile |
+| 🎨 Premium UI | Apple-inspired interface with Japanese pastel colors |
+| ⚡ Fast Performance | Powered by React + Vite |
+| ✨ Smooth Animations | Built using Framer Motion |
+| ♿ Accessibility | Semantic HTML and accessible components |
+
+---
+
+# 🖼 Screenshots
+
+## Landing Page
+
+<p align="center">
+<img src="./assets/landing-page.png" width="90%">
+</p>
+
+---
+
+## Dashboard Preview
+
+<p align="center">
+<img src="./assets/dashboard.png" width="90%">
+</p>
+
+---
+
+## Mobile View
+
+<p align="center">
+<img src="./assets/mobile.png" width="35%">
+</p>
+
+---
+
+# 🛠 Tech Stack
+
+### Frontend
+
+- React
+- Vite
+- Bootstrap 5
+- JavaScript
+- HTML5
+- CSS3
+
+### UI
+
+- Framer Motion
+- Lucide React
+- Apple-inspired Design
+- Japanese Minimalism
+
+---
+
+# 📂 Project Structure
+
+```text
+FocusFlow/
+│
+├── public/
+│
+├── src/
+│   ├── assets/
+│   ├── components/
+│   ├── pages/
+│   ├── styles/
+│   ├── App.jsx
+│   ├── main.jsx
+│
+├── assets/
+│   ├── banner.png
+│   ├── landing-page.png
+│   ├── dashboard.png
+│   ├── mobile.png
+│
+├── package.json
+├── vite.config.js
+└── README.md
 ```
 
 ---
 
-# Current Focus
+# ⚙ Installation
 
-- Full Stack Development
-- React & Vite
-- AI & Machine Learning
-- Computer Vision
-- FastAPI
-- PostgreSQL
-- System Design
-- Clean UI/UX
-- Linux
-- Open Source
+Clone the repository
 
----
+```bash
+git clone https://github.com/abieaaron8/FullStack-PRO-1.git
+```
 
-# Tech Stack
+Move into the project
 
-### Languages
+```bash
+cd FullStack-PRO-1
+```
 
-<p>
+Install dependencies
 
-<img src="https://skillicons.dev/icons?i=python,js,ts,java,c,cpp"/>
+```bash
+npm install
+```
 
-</p>
+Run development server
 
-### Frontend
+```bash
+npm run dev
+```
 
-<p>
+Build production version
 
-<img src="https://skillicons.dev/icons?i=react,vite,bootstrap,html,css,tailwind"/>
+```bash
+npm run build
+```
 
-</p>
+Preview production build
 
-### Backend
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=nodejs,fastapi,express"/>
-
-</p>
-
-### Database
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb"/>
-
-</p>
-
-### AI / ML
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow"/>
-
-</p>
-
-### Tools
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,docker,linux,figma,postman"/>
-
-</p>
+```bash
+npm run preview
+```
 
 ---
 
-# GitHub Analytics
+# 🎯 Design Philosophy
 
-<p align="center">
+FocusFlow follows a premium design language inspired by:
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=abieaaron8&show_icons=true&theme=transparent&hide_border=true"/>
+- 🍎 Apple Human Interface Guidelines
+- 🇯🇵 Japanese Minimalism
+- ⚡ Linear
+- ▲ Vercel
+- 📓 Notion
 
-<img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=abieaaron8&theme=transparent&hide_border=true"/>
+The interface emphasizes:
 
-</p>
-
----
-
-# Most Used Languages
-
-<p align="center">
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abieaaron8&layout=compact&hide_border=true&theme=transparent"/>
-
-</p>
-
----
-
-# Contribution Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=abieaaron8&theme=github-compact&hide_border=true"/>
-
-</p>
+- Simplicity
+- Consistency
+- Spacious layouts
+- Soft shadows
+- Matcha-inspired colors
+- Smooth micro-interactions
 
 ---
 
-# Featured Project
+# 📱 Responsive Design
 
-## FocusFlow
+Fully optimized for
 
-> A modern Student Management Platform inspired by enterprise university ERP systems.
-
-### Features
-
-- Apple-inspired Interface
-- Japanese Minimal Design
-- Responsive Layout
-- Bootstrap 5
-- React + Vite
-- Framer Motion
-- Dashboard UI
-- Academic Management
-- Beautiful Animations
+- 💻 Desktop
+- 💼 Laptop
+- 📱 Mobile
+- 📟 Tablet
 
 ---
 
-# Philosophy
+# 🎞 Animations
 
-> Simplicity is not the absence of complexity.
->
-> It is the result of mastering it.
+FocusFlow uses subtle animations to improve user experience.
 
----
-
-# Current Learning
-
-- Advanced React
-- Node.js
-- System Design
-- Machine Learning
-- Computer Networks
-- Embedded Systems
-- Linux
-- PostgreSQL
+- Fade In
+- Scroll Reveal
+- Card Hover Effects
+- Smooth Navigation
+- Interactive Buttons
+- Motion Transitions
 
 ---
 
-# Connect With Me
+# 📈 Future Roadmap
 
-<p align="center">
+- Authentication
+- Admin Dashboard
+- Faculty Portal
+- Student Login
+- Database Integration
+- Notifications
+- Analytics Charts
+- Dark Mode
+- Backend APIs
+- Cloud Deployment
 
-<a href="https://github.com/abieaaron8">
+---
 
-<img src="https://skillicons.dev/icons?i=github"/>
+# 🤝 Contributing
 
-</a>
+Contributions are welcome.
 
-&nbsp;&nbsp;
+1. Fork the repository
 
-<a href="https://linkedin.com">
+2. Create a feature branch
 
-<img src="https://skillicons.dev/icons?i=linkedin"/>
+```bash
+git checkout -b feature/my-feature
+```
 
-</a>
+3. Commit your changes
 
-&nbsp;&nbsp;
+```bash
+git commit -m "Add new feature"
+```
 
-<a href="mailto:yourmail@example.com">
+4. Push your branch
 
-<img src="https://skillicons.dev/icons?i=gmail"/>
+```bash
+git push origin feature/my-feature
+```
 
-</a>
+5. Open a Pull Request
 
-</p>
+---
+
+# ⭐ Support
+
+If you found this project useful,
+
+please consider giving it a ⭐ on GitHub.
+
+---
+
+# 👨‍💻 Author
+
+### Abie Aaron
+
+AI & Machine Learning Engineering Student
+
+GitHub
+
+https://github.com/abieaaron8
 
 ---
 
 <div align="center">
 
-### "Build software that people remember."
+### 🍃 FocusFlow
+
+*Designed for modern academic management.*
 
 <br>
 
-<img src="https://komarev.com/ghpvc/?username=abieaaron8&style=for-the-badge&color=6B8F71"/>
-
-<br><br>
-
-Designed with Matcha 🍵 aesthetics
+**Designed & Developed by Abie Aaron**
 
 </div>
