@@ -1,6 +1,6 @@
 # FocusFlow
 
-A modern **Student Management System** built with **React**, **Vite**, and **Bootstrap 5**, inspired by enterprise university ERP platforms while following a clean Apple-inspired design language with Japanese minimal aesthetics.
+A modern **Student Management System** built with **React**, **Vite**, and **Bootstrap 5**
 
 ---
 
