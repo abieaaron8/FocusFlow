@@ -14,6 +14,7 @@ export const SIDEBAR_PRIMARY_NAV = [
   { label: 'Faculty', path: '/faculty', icon: 'GraduationCap' },
   { label: 'Examinations', path: '/examinations', icon: 'FileCheck2' },
   { label: 'Analytics', path: '/analytics', icon: 'LineChart' },
+  { label: 'Practicum 2', path: '/practicum-2', icon: 'Layers' },
 ];
 
 export const SIDEBAR_ACCOUNT_NAV = [

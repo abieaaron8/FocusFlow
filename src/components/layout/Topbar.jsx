@@ -23,8 +23,8 @@ export function Topbar({
 
   return (
     <header className="ff-topbar px-3 px-md-4 py-2">
-      <div className="d-flex align-items-center justify-content-between gap-3">
-        <div className="d-flex align-items-center gap-2 gap-md-3">
+      <div className="d-flex flex-wrap align-items-center justify-content-between gap-2 gap-md-3">
+        <div className="d-flex align-items-center gap-2 gap-md-3 min-w-0">
           <button
             type="button"
             className="btn ff-btn ff-btn-secondary ff-btn-sm p-2 d-lg-none"
@@ -41,7 +41,7 @@ export function Topbar({
           </div>
         </div>
 
-        <div className="d-flex align-items-center gap-2">
+        <div className="d-flex flex-wrap align-items-center gap-2">
           <div className="d-none d-xl-flex align-items-center position-relative">
             <Search
               size={14}

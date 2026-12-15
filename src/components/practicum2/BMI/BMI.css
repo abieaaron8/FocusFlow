@@ -1,0 +1,110 @@
+.p2-bmi-card {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.p2-bmi-result {
+  background-color: var(--ff-surface-subtle);
+  border: 1px solid var(--ff-border);
+  border-radius: var(--ff-radius-md);
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.p2-bmi-score {
+  font-size: clamp(2rem, 3.2vw, 2.5rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+  color: var(--ff-text-primary);
+}
+
+.p2-bmi-scale {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.4rem;
+}
+
+.p2-bmi-band {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  min-width: 0;
+}
+
+.p2-bmi-band-bar {
+  height: 7px;
+  border-radius: var(--ff-radius-pill);
+  background-color: var(--ff-bg-secondary);
+  border: 1px solid var(--ff-border-subtle);
+  transition: background-color var(--ff-duration-fast) var(--ff-ease),
+    border-color var(--ff-duration-fast) var(--ff-ease),
+    transform var(--ff-duration-fast) var(--ff-ease);
+}
+
+.p2-bmi-band.is-active .p2-bmi-band-bar {
+  transform: scaleY(1.25);
+}
+
+.p2-bmi-band.is-active.is-underweight .p2-bmi-band-bar,
+.p2-bmi-band.is-active.is-overweight .p2-bmi-band-bar {
+  background-color: var(--ff-warning);
+  border-color: var(--ff-warning);
+}
+
+.p2-bmi-band.is-active.is-normal .p2-bmi-band-bar {
+  background-color: var(--ff-success);
+  border-color: var(--ff-success);
+}
+
+.p2-bmi-band.is-active.is-obese .p2-bmi-band-bar {
+  background-color: var(--ff-danger);
+  border-color: var(--ff-danger);
+}
+
+.p2-bmi-band-label {
+  font-size: 0.72rem;
+  line-height: 1.25;
+  color: var(--ff-text-tertiary);
+}
+
+.p2-bmi-band-range {
+  font-size: 0.7rem;
+  color: var(--ff-text-tertiary);
+}
+
+.p2-bmi-band.is-active .p2-bmi-band-label {
+  color: var(--ff-text-primary);
+  font-weight: 600;
+}
+
+.p2-bmi-alert {
+  background-color: var(--ff-danger-soft);
+  border: 1px solid var(--ff-danger);
+  color: var(--ff-danger);
+  border-radius: var(--ff-radius-sm);
+  padding: 0.65rem 0.85rem;
+  font-size: 0.875rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.p2-bmi-placeholder {
+  background-color: var(--ff-surface-subtle);
+  border: 1px dashed var(--ff-border);
+  border-radius: var(--ff-radius-md);
+  padding: 1.15rem;
+  color: var(--ff-text-secondary);
+  font-size: 0.875rem;
+}
+
+@media (max-width: 575.98px) {
+  .p2-bmi-scale {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.6rem;
+  }
+}

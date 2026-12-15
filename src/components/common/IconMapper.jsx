@@ -13,6 +13,7 @@ import {
   Settings,
   UserCheck,
   Sparkles,
+  Layers,
 } from 'lucide-react';
 
 const ICON_REGISTRY = {
@@ -30,6 +31,7 @@ const ICON_REGISTRY = {
   Settings,
   UserCheck,
   Sparkles,
+  Layers,
 };
 
 export function IconMapper({ name, size = 19, className = '', strokeWidth = 1.65 }) {

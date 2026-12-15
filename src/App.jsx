@@ -20,6 +20,7 @@ const AnalyticsPage = lazy(() => import('./pages/AnalyticsPage.jsx'));
 const SettingsPage = lazy(() => import('./pages/SettingsPage.jsx'));
 const ProfilePage = lazy(() => import('./pages/ProfilePage.jsx'));
 const ContactPage = lazy(() => import('./pages/ContactPage.jsx'));
+const PracticumTwoPage = lazy(() => import('./pages/PracticumTwoPage.jsx'));
 
 function AppRoutes() {
   const { isDark, toggleTheme } = useTheme();
@@ -112,6 +113,10 @@ function AppRoutes() {
         <Route
           path="/profile"
           element={renderWorkspace('Profile', <ProfilePage />)}
+        />
+        <Route
+          path="/practicum-2"
+          element={renderWorkspace('Practicum 2', <PracticumTwoPage />)}
         />
 
         <Route path="*" element={<Navigate to="/" replace />} />
